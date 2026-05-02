@@ -49,61 +49,50 @@
   display: grid;
   grid-template-columns: 1fr auto;
   column-gap: 0.5rem;
-  row-gap: 0.65rem;
   align-items: center;
 }
 
-.composer-input-wrap {
+.composer-main-row {
   grid-column: 1;
   grid-row: 1;
-  min-width: 0;
-}
-
-.composer-due-block {
-  grid-column: 1;
-  grid-row: 2;
-  min-width: 0;
   display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 0.35rem;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
 }
 
-.composer-due-label {
-  display: block;
-  font-size: 0.8rem;
-  color: var(--muted);
-  line-height: 1.2;
-}
-
-.composer-due-input {
-  width: 100%;
+.composer-main-row .composer-due-input {
+  flex: 0 0 auto;
   box-sizing: border-box;
+  width: 12.25rem;
+  max-width: min(12.25rem, 44vw);
   border: 1px solid var(--line);
-  border-radius: 0.65rem;
-  padding: 0.45rem 0.65rem;
+  border-radius: 0.55rem;
+  padding: 0.32rem 0.4rem;
   font: inherit;
-  font-size: 0.9rem;
+  font-size: 0.8125rem;
+  line-height: 1.25;
   color: var(--fg);
   background: var(--surface);
   outline: none;
   transition: border-color 0.15s, box-shadow 0.15s;
 }
 
-.composer-due-input:focus {
+.composer-main-row .composer-due-input:focus {
   border-color: var(--brand-1);
   box-shadow: 0 0 0 3px var(--focus-ring);
 }
 
 .composer-input {
-  display: block;
-  width: 100%;
+  flex: 1;
+  min-width: 0;
   box-sizing: border-box;
   border: 1px solid var(--line);
-  border-radius: 0.65rem;
-  padding: 0.55rem 0.75rem;
+  border-radius: 0.55rem;
+  padding: 0.42rem 0.6rem;
   font: inherit;
-  font-size: 1rem;
+  font-size: 0.9rem;
+  line-height: 1.3;
   color: var(--fg);
   background: var(--surface);
   outline: none;

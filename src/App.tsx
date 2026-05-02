@@ -164,7 +164,7 @@ export default function App() {
       <main className="card">
         <form className="composer" onSubmit={submit}>
           <div className="composer-grid">
-            <div className="composer-input-wrap">
+            <div className="composer-main-row">
               <input
                 className="composer-input"
                 value={input}
@@ -173,23 +173,19 @@ export default function App() {
                 aria-label="新任务标题"
                 maxLength={500}
               />
-            </div>
-            <button type="submit" className="composer-submit">
-              添加
-            </button>
-            <div className="composer-due-block">
-              <label className="composer-due-label" htmlFor="new-task-due">
-                截止时间（可选）
-              </label>
               <input
                 id="new-task-due"
                 type="datetime-local"
                 className="composer-due-input"
                 value={newDue}
                 onChange={(e) => setNewDue(e.target.value)}
-                aria-label="新任务截止时间"
+                aria-label="截止时间（可选）"
+                title="截止时间（可选）"
               />
             </div>
+            <button type="submit" className="composer-submit">
+              添加
+            </button>
           </div>
         </form>
 
