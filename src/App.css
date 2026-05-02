@@ -57,20 +57,21 @@
   grid-row: 1;
   display: flex;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.35rem;
   min-width: 0;
 }
 
 .composer-main-row .composer-due-input {
   flex: 0 0 auto;
   box-sizing: border-box;
-  width: 12.25rem;
-  max-width: min(12.25rem, 44vw);
+  /* 贴近「yyyy/mm/dd, hh:mm」+ 内置日历按钮，少留白 */
+  width: 10.375rem;
+  max-width: min(10.375rem, 42vw);
   border: 1px solid var(--line);
   border-radius: 0.55rem;
-  padding: 0.32rem 0.4rem;
+  padding: 0.26rem 0.22rem 0.26rem 0.34rem;
   font: inherit;
-  font-size: 0.8125rem;
+  font-size: 0.75rem;
   line-height: 1.25;
   color: var(--fg);
   background: var(--surface);
